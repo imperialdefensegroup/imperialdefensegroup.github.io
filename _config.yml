@@ -29,3 +29,14 @@ social:
 
 # Si verificas por meta en Search Console, pega aquí tu código:
 # google_site_verification: "google3969f57c69dd6c78.html"
+
+# Estas rutas deben seguir accesibles, pero no son páginas para indexar.
+defaults:
+  - scope:
+      path: "articulos/index.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "google3969f57c69dd6c78.html"
+    values:
+      sitemap: false
