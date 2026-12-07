@@ -120,7 +120,7 @@ Las dos proyectan un centro definido con luz alrededor. En una linterna tan pequ
 <div style="max-width:620px;margin:1.5rem auto"><a href="https://flashlightgo.com/products/weltool-t1-pro-tac-edc-flashlight"><img src="https://cdn.shopify.com/s/files/1/0629/7039/6821/files/6b9d8a8599fe6d2b32224eb2e6304d71.jpg?v=1698650728&amp;width=550" alt="Weltool T1 Pro TAC negra sobre una roca" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px"/></a></div>
 
 <div style="margin:1.75rem 0">
-  <iframe src="https://www.youtube-nocookie.com/embed/YXPOrtaGup4" title="FlashLight Crazy compara la Weltool T1 Pro y la T1 Pro TAC" style="display:block;width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/YXPOrtaGup4" title="Comparativa en vídeo: Weltool T1 Pro y T1 Pro TAC" style="display:block;width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 ## T2 TAC con TC20N: mi elección si solo llevo una
