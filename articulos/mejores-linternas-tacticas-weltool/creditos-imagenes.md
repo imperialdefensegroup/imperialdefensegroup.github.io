@@ -8,9 +8,8 @@ sitemap: false
 
 ## Fotografías de producto
 
-Las fotografías de los modelos se muestran desde los archivos originales de las fichas de FlashlightGo. No son fotografías propias ni capturas de las pruebas de YouTube.
+Las fotografías de los modelos se muestran desde los archivos originales de las fichas de FlashlightGo. No son fotografías propias.
 
-- [T1 Pro V4: galería de producto](https://flashlightgo.com/products/weltool-t1pro-v4-730lm-aa-14500-edc-flashlight)
 - [T1 Pro TAC: galería de producto](https://flashlightgo.com/products/weltool-t1-pro-tac-edc-flashlight)
 - [T2 TAC: galería de producto](https://flashlightgo.com/products/weltool-t2-tac-1900lumens-led-tactical-flashlight)
 - [TC20N: galería de producto](https://flashlightgo.com/products/weltool-tc20n-tailcap)
