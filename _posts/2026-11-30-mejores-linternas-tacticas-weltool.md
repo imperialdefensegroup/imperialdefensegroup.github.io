@@ -10,13 +10,13 @@ author: Imperial Defense Group
 lang: es
 categories: [equipamiento, iluminacion]
 tags: [Weltool, linternas tácticas, T1 Pro, T1 Pro TAC, T2 TAC, TC20N, T8 Plus TAC]
-image: /assets/img/weltool-linternas-portada.jpg
-thumbnail: /assets/img/weltool-linternas-portada.jpg
-image_alt: "Haz de una linterna de mano sobre una ladera al anochecer"
+image: "https://cdn.shopify.com/s/files/1/0629/7039/6821/products/29a3f0b357da8078bda0b275ea41e54c.jpg?v=1755676737&width=1200"
+thumbnail: "https://cdn.shopify.com/s/files/1/0629/7039/6821/products/29a3f0b357da8078bda0b275ea41e54c.jpg?v=1755676737&width=650"
+image_alt: "Weltool T2 TAC verde en la mano"
 interview_dark: true
 ---
 
-[![Haz de una linterna de mano sobre una ladera al anochecer, imagen de ambiente](/assets/img/weltool-linternas-portada.jpg)](/articulos/mejores-linternas-tacticas-weltool/creditos-imagenes/#portada "Créditos de la portada")
+<div style="max-width:760px;margin:1.5rem auto"><a href="https://flashlightgo.com/products/weltool-t2-tac-1900lumens-led-tactical-flashlight"><img src="https://cdn.shopify.com/s/files/1/0629/7039/6821/products/29a3f0b357da8078bda0b275ea41e54c.jpg?v=1755676737&amp;width=1200" alt="Weltool T2 TAC verde en la mano" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px"/></a></div>
 
 Para elegir una linterna de mano, antes que los lúmenes miro el interruptor. ¿En qué nivel arranca? ¿Cuánto tengo que apretar para encenderla? ¿Puedo llevarla con las llaves sin que se active sola? En esta selección de Weltool, la diferencia que más me interesa no es la que separa a la más pequeña de la más potente. Es el pequeño reborde del **TC20N**, que cambia cómo se lleva una T2 TAC en el bolsillo.
 
@@ -41,8 +41,15 @@ La **T1 Pro V4** es la que más me encaja para diario. El pulsador trasero permi
 
 La **T1 Pro TAC** busca otra cosa: arranca siempre en alto y deja el bajo fuera de la secuencia habitual. A igualdad de tamaño, yo elegiría la TAC si quiero que el interruptor responda siempre igual, no porque dé más luz. De hecho, en las versiones comparadas aquí es la V4 la que declara más lúmenes y candelas.
 
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin:1.5rem 0;align-items:center">
+  <a href="https://flashlightgo.com/products/weltool-t1pro-v4-730lm-aa-14500-edc-flashlight"><img src="https://cdn.shopify.com/s/files/1/0629/7039/6821/files/f179dab9a01c5c655a207ec3bc906c9d.jpg?v=1794363683&amp;width=550" alt="Weltool T1 Pro V4 negra" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px"/></a>
+  <a href="https://flashlightgo.com/products/weltool-t1-pro-tac-edc-flashlight"><img src="https://cdn.shopify.com/s/files/1/0629/7039/6821/files/6b9d8a8599fe6d2b32224eb2e6304d71.jpg?v=1698650728&amp;width=550" alt="Weltool T1 Pro TAC negra sobre una roca" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px"/></a>
+</div>
+
+**Qué muestra FlashLight Crazy.** En la [comparativa de mesa (3:50)](https://www.youtube.com/watch?v=YXPOrtaGup4&t=230s) se aprecia la diferencia de manejo: su T1 Pro empieza en medio y la TAC entra directamente en alto. A partir de [8:30](https://www.youtube.com/watch?v=YXPOrtaGup4&t=510s) prueba ambas en el mismo recorrido; desde [10:15](https://www.youtube.com/watch?v=YXPOrtaGup4&t=615s) llega a proyectar los dos haces en el mismo plano. El de su T1 Pro se ve más blanco que el de su TAC. El probador cita **5.700 K frente a 5.000 K para esas unidades**, pero que un punto parezca más blanco o más brillante en cámara no demuestra que alcance más. No traslado esa temperatura de color ni las cifras del vídeo a la V4 de la ficha.
+
 <div style="margin:1.75rem 0">
-  <iframe src="https://www.youtube-nocookie.com/embed/YXPOrtaGup4" title="FlashLight Crazy compara la Weltool T1 Pro y la T1 Pro TAC" style="display:block;width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/YXPOrtaGup4?start=230" title="FlashLight Crazy compara la Weltool T1 Pro y la T1 Pro TAC" style="display:block;width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 ## T2 TAC con TC20N: mi elección si solo llevo una
@@ -51,9 +58,13 @@ La **T2 TAC** es el salto lógico desde una T1 si se quiere más luz sin pasar a
 
 El TC20N es un tapón trasero completo que Weltool declara compatible con la T2 TAC. El borde sobresale alrededor del pulsador, así que una superficie plana presiona antes el reborde que el botón. Además, permite dejar la linterna de pie sobre una mesa. Es una protección física, **no un bloqueo**: una llave u otro objeto estrecho aún puede alcanzar el pulsador. No lo compraría para ganar potencia, sino para evitar llevar un botón expuesto en el bolsillo.
 
-En la [prueba de la T2 TAC de FlashLight Crazy](https://www.youtube.com/watch?v=64uDy4AmybE) se ve cómo reparte la luz entre el centro del haz y la periferia. Es una referencia visual de la linterna de serie, no una prueba del TC20N ni una medición de alcance.
+**Qué muestra FlashLight Crazy.** En [4:24–5:10](https://www.youtube.com/watch?v=64uDy4AmybE&t=264s) mide unos **134 mm** y pesa su unidad verde: **141,85 g con batería y clip**. Es una referencia útil para el bolsillo que complementa los 95 g sin batería de la ficha. En la pared, [desde 9:25](https://www.youtube.com/watch?v=64uDy4AmybE&t=565s), se distingue el centro bien definido y la corona alrededor. En exterior se ve mejor la diferencia entre el [alto, rotulado 1.900 lm](https://www.youtube.com/watch?v=64uDy4AmybE&t=615s), que ilumina también parte del suelo cercano, y el [bajo, rotulado 53 lm](https://www.youtube.com/watch?v=64uDy4AmybE&t=655s), cuya periferia aparece más tenue. Los números son los que indica el vídeo, no una medición fotométrica. La linterna probada lleva su **tapón de serie**: la compatibilidad y la protección física del TC20N se documentan aparte, no se ponen a prueba en el vídeo.
 
-[![Linterna de mano sobre el suelo del bosque, fotografía de ambiente](/assets/img/weltool-linternas-bosque.jpg)](/articulos/mejores-linternas-tacticas-weltool/creditos-imagenes/#bosque "Créditos de la fotografía")
+<div style="max-width:490px;margin:1.5rem auto"><a href="https://flashlightgo.com/products/weltool-tc20n-tailcap"><img src="https://cdn.shopify.com/s/files/1/0629/7039/6821/files/330f315eda24c46d42e56c0da4f4e146.jpg?v=1795146458&amp;width=700" alt="Detalle del TC20N negro y del reborde que rodea el pulsador" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px"/></a></div>
+
+<div style="margin:1.75rem 0">
+  <iframe src="https://www.youtube-nocookie.com/embed/64uDy4AmybE?start=565" title="FlashLight Crazy prueba la Weltool T2 TAC de serie" style="display:block;width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ## T8 Plus TAC: cuando de verdad hace falta alcance
 
@@ -61,6 +72,16 @@ La **T8 Plus TAC** es la que escogería para revisar un terreno abierto o ilumin
 
 También importa cuánto dura el máximo. Weltool indica que, en alto continuo, la T8 Plus TAC baja a **1.000 lm a los tres minutos**. Por eso no leería «2.180 lm» como si fuera el rendimiento de toda una ronda. Y aquí el apellido importa: la T8 Plus a secas y la **T8 Plus TAC** no tienen los mismos modos.
 
+**Qué muestra FlashLight Crazy.** Con la 21700 y el clip, su unidad dio **204,57 g** en la [báscula de la reseña](https://www.youtube.com/watch?v=PfcxS4fZ04g&t=223s): unos **63 g más** que la T2 TAC que pesó en el otro vídeo. En su [prueba de calor](https://www.youtube.com/watch?v=PfcxS4fZ04g&t=588s), el termómetro marcó **52,4 °C cerca del cabezal tras un minuto y medio**. Es una lectura puntual de esa unidad, no una curva térmica ni una prueba de cuánto mantiene el máximo. El haz se entiende bien [desde 10:38](https://www.youtube.com/watch?v=PfcxS4fZ04g&t=638s): punto central estrecho, luz periférica visible y, ya fuera, un haz muy marcado en la niebla. Esas tomas explican su carácter, pero no verifican los 636 m anunciados. Y hay un detalle para quien usa mucho el bajo: en la **T8 Plus TAC** el estroboscópico va antes en la secuencia secundaria, algo que también incomodó al revisor; la **T2 TAC que probó** da acceso al bajo sin pasar por ese destello.
+
+<div style="max-width:620px;margin:1.5rem auto"><a href="https://flashlightgo.com/products/weltool-t8plus-tac-2180-lumens-tactical-flashlight"><img src="https://cdn.shopify.com/s/files/1/0629/7039/6821/files/7fe77ed3d2ea89309454486060dcee8c.jpg?v=1691047934&amp;width=850" alt="Weltool T8 Plus TAC negra en el exterior" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:8px"/></a></div>
+
+<div style="margin:1.75rem 0">
+  <iframe src="https://www.youtube-nocookie.com/embed/PfcxS4fZ04g?start=638" title="FlashLight Crazy prueba el haz de la Weltool T8 Plus TAC" style="display:block;width:100%;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ## Con cuál me quedaría
 
 Para llevar todos los días sin notar el peso, **T1 Pro V4**. Si quiero el mismo tamaño pero un arranque siempre en alto, **T1 Pro TAC**. Si necesito iluminar a distancia y el tamaño no manda, **T8 Plus TAC**. Pero si tuviera que quedarme con una para casi todo, sería la **T2 TAC con TC20N**. Da un salto claro frente a las T1 y, para mí, el pulsador protegido aporta más en el día a día que el alcance extra de la T8.
+
+[Créditos de las fotografías](/articulos/mejores-linternas-tacticas-weltool/creditos-imagenes/)
