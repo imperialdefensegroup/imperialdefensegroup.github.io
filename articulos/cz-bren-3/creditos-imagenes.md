@@ -11,9 +11,7 @@ interview_dark: true
 
 ## Foto de portada
 
-[Ty Pilgrim / U.S. Air Force, vía DVIDS](https://www.dvidshub.net/image/9786888/us-czech-republic-sof-participate-ew-spiral). Operador de fuerzas especiales de la República Checa durante Emerald Warrior Spiral, junio de 2026. Fotografía de contexto: no se presenta el fusil de esta imagen como un CZ BREN 3. Imagen de dominio público según DVIDS, optimizada para la web.
-
-The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.
+Fotografía aportada para el artículo. Se utiliza como imagen de contexto, no como identificación de un CZ BREN 3.
 
 ## Foto del fusil
 
