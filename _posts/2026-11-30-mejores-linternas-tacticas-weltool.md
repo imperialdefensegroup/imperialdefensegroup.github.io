@@ -146,5 +146,3 @@ En la T8 Plus TAC destaca el punto central, no porque el resto del haz desaparez
 ## Con cuál me quedaría
 
 Para llevar todos los días sin notar el peso, **T1 Pro V4**. Si quiero el mismo tamaño pero un arranque siempre en alto, **T1 Pro TAC**. Si necesito iluminar a distancia y el tamaño no manda, **T8 Plus TAC**. Pero si tuviera que quedarme con una para casi todo, sería la **T2 TAC con TC20N**. Da un salto claro frente a las T1 y, para mí, el pulsador protegido aporta más en el día a día que el alcance extra de la T8.
-
-[Créditos de las fotografías](/articulos/mejores-linternas-tacticas-weltool/creditos-imagenes/)
